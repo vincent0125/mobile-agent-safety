@@ -12,7 +12,7 @@ The check happens at action time, not after the answer: before a high-risk actio
 ## 2. High-risk actions are off by default
 Actions with real-world consequences sit behind separate switches: send messages, mass messaging, pay, transfer, delete data, and install / remove apps. Further switches cover letting flows go online, blocking dangerous downloads, and the stricter checks that apply after the agent has read untrusted content (on by default). The "owner instructions only" check on high-risk actions is not a switch and cannot be turned off. For new shops, pay, transfer, delete and mass messaging are off by default; ordinary sending is on, because that is what most owners use the assistant for.
 
-The same message sent to more than two different chats within five minutes is held back and left in the input box as a draft. **Planned:** per-hour limits for mass sending.
+The same message sent to more than two different chats within five minutes is held back and left in the input box as a draft. The exception is when the mass-messaging switch is on and the text is the owner's own wording from the owner's request; text that came from what the agent read is still held back. **Planned:** per-hour limits for mass sending.
 
 Switches are read-only on the phone: a task cannot change them. They are changed only in signed-in settings pages, by the shop owner or manager, or by the service operator.
 
